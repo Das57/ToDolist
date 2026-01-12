@@ -1,0 +1,12 @@
+.todo-list {
+  width: 100%;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #999;
+  font-style: italic;
+}
+
